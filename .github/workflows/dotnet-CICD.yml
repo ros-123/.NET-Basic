@@ -28,5 +28,5 @@ jobs:
       - name: Build Application
         run: dotnet build --no-restore
 
-      - name: Run Application
-        run: dotnet run --no-build
+      # - name: Run Application
+      #   run: dotnet run --no-build
